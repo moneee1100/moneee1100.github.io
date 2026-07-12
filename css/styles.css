@@ -1,0 +1,571 @@
+h1{
+    color:black;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    text-decoration: underline blue;
+
+}
+
+/* ctrl + space para tener el cuadrado de opciones*/ 
+
+header{
+  background-color: #C8102E;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  border-radius: 40px;
+  border: 10px solid blue
+}
+
+body{
+
+background-color: bisque;
+
+
+}
+nav ul{
+  display: flex;
+  list-style: none;
+}
+
+nav li{
+  margin-right: 20px;
+  
+}
+
+p{
+    text-transform:none;
+}
+
+.subtitulo_color{
+    color:black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.subtitulo_color1{
+    color:blue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+/* https://fonts.google.com/ para buscar tipografias */
+/* https://htmlcolorcodes.com/ para buscar codigos de colores*/
+
+
+.card{
+  background-color: gray;
+  width: 300px; /*va a 300px pero no funcionaba el wrap*/
+  border: 10px solid black;
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+}
+
+.contenedor_padre{
+  margin: 0 auto;   /* abajo de este habia un width 1200px*/
+  background-color: bisque;
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+/*la card de fiat de abajo está hecha con Gemini*/
+/* Importar una fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+.fiat-card {
+  width: 350px;
+  background-color: #FFFFFF; /* Blanco puro de la carrocería */
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Sombra elegante */
+  overflow: hidden;
+  font-family: 'Roboto', sans-serif;
+  border: 1px solid #E0E0E0; /* Contorno sutil */
+  transition: transform 0.3s ease;
+}
+
+.fiat-card:hover {
+  transform: translateY(-5px); /* Efecto dinámico al pasar el mouse */
+}
+
+.fiat-card-header {
+  height: 120px;
+  /* Gris oscuro/Negro mate imitando la parrilla y el techo bitono */
+  background-color: #212529; 
+  /* Borde inferior rojo sutil, característico del logo Fiat */
+  border-bottom: 4px solid #C8102E; 
+}
+
+.fiat-card-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.fiat-card-title {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #1A1A1A; /* Texto oscuro para máxima legibilidad */
+  font-weight: 700;
+}
+
+.fiat-card-text {
+  margin: 0 0 24px 0;
+  font-size: 14px;
+  color: #555555; /* Gris intermedio para el texto descriptivo */
+  line-height: 1.5;
+}
+
+.fiat-btn {
+  background-color: #212529; /* Botón oscuro haciendo juego con los detalles */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.fiat-btn:hover {
+  background-color: #C8102E; /* Al pasar el mouse, cambia al rojo Fiat */
+  transform: scale(1.05);
+}
+
+/*la card de fiat de arriba está hecha con Gemini*/
+
+.card2{
+  background-color: rgb(0, 181, 252);
+  width: 700px;
+  border: 10px solid  rgb(0, 81, 255);
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+}
+
+/*la card de abajo es de Gemini flash*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+.ranger-card {
+  display: flex;
+  width: 1000px;
+  height: 450px;
+  background-color: #F8FAFC; /* Fondo claro y limpio, como de estudio fotográfico */
+  border-radius: 20px;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 15px 35px rgba(0, 75, 135, 0.15); /* Sombra con un sutil toque azul */
+  border: 1px solid #E2E8F0;
+  margin: 20px auto;
+}
+
+.ranger-card-content {
+  flex: 1;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ranger-tag {
+  align-self: flex-start;
+  background-color: #E2E8F0; /* Gris cromo suave */
+  color: #1E293B; /* Carbón oscuro */
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+}
+
+.ranger-title {
+  color: #002C5B; /* El azul oscuro corporativo de Ford */
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 15px 0;
+  line-height: 1.2;
+}
+
+.ranger-description {
+  color: #475569; /* Gris intermedio para lectura fluida */
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+.ranger-features {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.feature-item {
+  font-size: 13px;
+  color: #334155;
+  background-color: #FFFFFF;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+/* El Botón que combina con el Azul Ranger */
+.ranger-btn {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #005A9C 0%, #003B70 100%); /* Degradado del azul de la carrocería */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 36px;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 90, 156, 0.4);
+  transition: all 0.3s ease;
+}
+
+.ranger-btn:hover {
+  background: linear-gradient(135deg, #0072CE 0%, #005A9C 100%); /* Se vuelve más brillante al pasar el mouse */
+  box-shadow: 0 6px 20px rgba(0, 114, 206, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Sección de la Imagen (Derecha) */
+.ranger-card-image {
+  flex: 1;
+  /* Reemplaza este degradado por la URL de tu imagen si lo deseas */
+  background: linear-gradient(135deg, rgba(0,44,91,0.1) 0%, rgba(15,23,42,0.3) 100%), 
+              url('https://via.placeholder.com/500x450/005A9C/FFFFFF?text=Ford+Ranger') center/cover no-repeat;
+  position: relative;
+}
+
+/* Detalle estético: un borde interior cromado en el lado de la imagen */
+.ranger-card-image::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 4px;
+  background: linear-gradient(to bottom, #CBD5E1, #94A3B8); /* Simula el aplique cromado del frente */
+}
+
+/*la card de arriba es de Gemini flash*/
+
+@media screen and (max-width:800px){
+  header{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+  }
+}
+
+
+.contenedor_padre1{
+
+margin: 0 auto;   /* abajo de este habia un width 1200px*/
+  background-color: bisque;
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;  
+  align-items: start;
+
+
+
+}
+
+.card3{
+
+background-color: rgb(255, 72, 72);
+  width: 700px;
+  border: 10px solid rgb(126, 0, 0);
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+}
+
+.card4{
+
+background-color: rgb(255, 255, 48);
+  width: 700px;
+  border: 10px solid rgb(114, 114, 0);
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+
+}
+
+.card5{
+
+background-color: rgb(0, 204, 0);
+  width: 700px;
+  border: 10px solid green;
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+
+
+}
+
+.card6{
+
+background-color: rgb(225, 0, 255);
+  width: 700px;
+  border: 10px solid rgb(98, 0, 255);
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+
+}
+
+.card7{
+
+background-color: rgb(0, 91, 209);
+  width: 700px;
+  border: 10px solid rgb(1, 0, 83);
+  padding: 5px;
+  text-align: center;
+  border-radius: 50px;
+  margin: 20px;
+
+
+
+
+
+
+
+}
+
+.contenedor_padre2 {
+
+margin: 0 auto;   /* abajo de este habia un width 1200px*/
+  background-color: bisque;
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+
+
+
+
+
+}
+
+
+
+.card-ranger {
+    width: 1000px;
+    min-height: 400px;
+    background: linear-gradient(
+        135deg,
+        #003b70,
+        #005fa8,
+        #1b2d3f
+    );
+    border-radius: 20px;
+    padding: 40px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+    font-family: Arial, sans-serif;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.card-content {
+    max-width: 500px;
+}
+
+.card-ranger h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.card-ranger p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #d8e7f5;
+}
+
+.card-ranger button {
+    margin-top: 25px;
+    padding: 14px 35px;
+    
+
+    background: #00a6e0;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,166,224,0.4);
+}
+
+.card-ranger button:hover {
+    background: #0077b8;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+.cardita {
+    width: 450px;
+    background: linear-gradient(145deg, #111111, #252525);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    color: white;
+    font-family: Arial, sans-serif;
+    border: 1px solid #444;
+    height: auto;
+    margin-bottom: 10px;
+    
+}
+
+.cardita img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.cardita-content {
+    padding: 25px;
+}
+
+.cardita h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #e6e6e6;
+    letter-spacing: px;
+}
+
+.cardita p {
+    color: #bdbdbd;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #c90000, #ff2b2b);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff2b2b, #c90000);
+    transform: scale(1.05);
+}
+
+
+.contenedor_padre3 {
+
+margin: 0 auto;   /* abajo de este habia un width 1200px*/
+  background-color: bisque;
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 50px;
+  margin-bottom: 100px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
